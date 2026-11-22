@@ -19,10 +19,8 @@ public class VolumeMinMaxController : MonoBehaviour
             return;
         }
 
-        // Подписываемся на изменение
         volumeSlider.onValueChanged.AddListener(OnVolumeChanged);
 
-        // Применяем начальное значение
         OnVolumeChanged(volumeSlider.value);
     }
 
